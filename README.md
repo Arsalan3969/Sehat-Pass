@@ -269,41 +269,6 @@ The compiled binary will be located at:
 
 ---
 
-## 📸 Screenshots
-
-### 🧑 Patient Experience & Appointments
-<p align="center">
-  <img src="screenshots/patient-home.png" width="220" alt="Patient Home Dashboard" />
-  &nbsp;
-  <img src="screenshots/doctor-discovery.png" width="220" alt="Doctor Discovery" />
-  &nbsp;
-  <img src="screenshots/doctor-profile.png" width="220" alt="Doctor & Clinic Profile" />
-  &nbsp;
-  <img src="screenshots/book-appointment.png" width="220" alt="15-Minute Slot Booking" />
-</p>
-
-### 🩺 Health Records & Sehat AI
-<p align="center">
-  <img src="screenshots/medicines.png" width="220" alt="Medicine Management & Schedules" />
-  &nbsp;
-  <img src="screenshots/medical-reports.png" width="220" alt="Diagnostic Lab Reports" />
-  &nbsp;
-  <img src="screenshots/sehat-ai.png" width="220" alt="Context-Aware Sehat AI" />
-</p>
-
-### 👨‍⚕️ Doctor Clinical Portal
-<p align="center">
-  <img src="screenshots/doctor-dashboard.png" width="220" alt="Doctor Activity Dashboard" />
-  &nbsp;
-  <img src="screenshots/doctor-appointments.png" width="220" alt="Appointment Lifecycle Management" />
-  &nbsp;
-  <img src="screenshots/doctor-patients.png" width="220" alt="Patient Directory" />
-  &nbsp;
-  <img src="screenshots/doctor-patient-details.png" width="220" alt="Clinical Summary & Consultation Notes" />
-</p>
-
----
-
 ## 🧪 Testing & Verification
 
 The SehatPass codebase is thoroughly validated with an automated test suite:
@@ -328,7 +293,7 @@ flutter test
 ## 👥 Authors & Contributors
 
 - **Muhammad Arsalan Bin Tariq** &mdash; [@Arsalan3969](https://github.com/Arsalan3969)
-- **Abdul Wahab** &mdash; [@abdulwahab5269](https://github.com/abdulwahab5269)
+- **Antigravity**
 
 ---
 
