@@ -256,9 +256,7 @@ flutter run
 
 ### Latest Release — v1.0.0
 
-[⬇️ Download Android APK (v1.0.0)](https://github.com/Arsalan3969/SehatPass/releases/latest)
-
-> 💡 **Release Assets:** You can also find all release notes and APK binaries in the [GitHub Releases](https://github.com/Arsalan3969/SehatPass/releases) section.
+[⬇️ Download Android APK (v1.0.0)](https://github.com/Arsalan3969/Sehat-Pass/releases/tag/v1.0.0)
 
 To build the release APK locally:
 ```bash
