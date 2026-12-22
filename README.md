@@ -163,7 +163,7 @@ graph TD
 ```
 
 ### Tech Stack Breakdown
-- **Frontend / Mobile:** Flutter 3.13+, Dart 3.1+, Material 3, `syncfusion_flutter_pdf`, `qr_flutter`, `image_picker`, `flutter_local_notifications`, `timezone`.
+- **Frontend / Mobile:** Flutter 3.13+, Dart 3.1+, Material 3, `syncfusion_flutter_pdf`, `qr_flutter`, `image_picker`, `file_picker`, `flutter_markdown`, `url_launcher`, `flutter_dotenv`, `flutter_local_notifications`, `timezone`.
 - **Native Android:** Kotlin, `androidx.core`, `LockScreenEmergencyManager`, `EmergencyQrActivity`.
 - **Backend & Database:** Supabase, PostgreSQL 15+, `pgvector`, Row Level Security (RLS), Database Triggers & Functions.
 - **Serverless Compute:** Supabase Edge Functions (Deno, TypeScript).
@@ -217,7 +217,7 @@ SehatPass/
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/Arsalan3969/SehatPass.git
+git clone https://github.com/Arsalan3969/Sehat-Pass.git
 cd SehatPass
 ```
 
@@ -254,9 +254,16 @@ flutter run
 
 ## 📱 Download SehatPass
 
-### Latest Release — v1.0.0
+### Latest Release — v1.0.2
 
-[⬇️ Download Android APK (v1.0.0)](https://github.com/Arsalan3969/Sehat-Pass/releases/tag/v1.0.1)
+[⬇️ Download Android APK (v1.0.2 — SehatPass-v1.0.2.apk)](https://github.com/Arsalan3969/Sehat-Pass/releases/tag/v1.0.2)
+
+### Guest / Demo Login Details
+> **Placeholder:** `[Add guest/demo login email and password here before final submission]`
+
+## 📲 Scan to Download
+
+![SehatPass Download QR](assets/sehatpass-qr.png)
 
 To build the release APK locally:
 ```bash
@@ -285,6 +292,13 @@ To run the test suite locally:
 ```bash
 flutter test
 ```
+
+---
+
+## 📋 Disclosures
+
+- **Boilerplate & Scaffolding:** The project was initialized using standard Flutter `flutter create` scaffolding, including platform runners and default configuration files. No third-party application templates, UI kits, or starter codebases were used. All application features and project-specific components were developed for SehatPass.
+- **AI Tools:** ChatGPT and Antigravity were used as AI coding assistants during development.
 
 ---
 
