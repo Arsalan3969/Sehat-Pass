@@ -194,6 +194,9 @@ class _DoctorProfileScreenState extends State<DoctorProfileScreen> {
               Navigator.pop(ctx);
               try {
                 await AuthService.instance.signOut();
+                if (context.mounted) {
+                  Navigator.of(context).popUntil((route) => route.isFirst);
+                }
               } catch (e) {
                 if (context.mounted) {
                   ScaffoldMessenger.of(context).showSnackBar(
