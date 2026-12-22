@@ -258,8 +258,14 @@ flutter run
 
 [⬇️ Download Android APK (v1.0.2 — SehatPass-v1.0.2.apk)](https://github.com/Arsalan3969/Sehat-Pass/releases/tag/v1.0.2)
 
-### Guest / Demo Login Details
-> **Placeholder:** `[Add guest/demo login email and password here before final submission]`
+## 🔐 Demo Credentials
+
+These demo accounts are provided for testing the Patient and Doctor workflows:
+
+| Role | Email | Password |
+| --- | --- | --- |
+| **Patient** | `arsalanpatienttest@gmail.com` | `abcd1234` |
+| **Doctor** | `arsalandoctortest@gmail.com` | `abcd1234` |
 
 ## 📲 Scan to Download
 
