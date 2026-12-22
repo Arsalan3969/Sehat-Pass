@@ -7,7 +7,7 @@
 [![Supabase](https://img.shields.io/badge/Supabase-Backend%20%26%20Auth-3ECF8E?logo=supabase&logoColor=white)](https://supabase.com)
 [![Google Gemini](https://img.shields.io/badge/Google%20Gemini-AI%20%26%20Embeddings-8E75B2?logo=google&logoColor=white)](https://ai.google.dev)
 [![Android](https://img.shields.io/badge/Platform-Android-3DDC84?logo=android&logoColor=white)](https://android.com)
-[![Tests](https://img.shields.io/badge/Tests-332%20Passed-brightgreen)](https://github.com/Arsalan3969/SehatPass)
+[![Tests](https://img.shields.io/badge/Tests-332%20Passed-brightgreen)](https://github.com/Arsalan3969/Sehat-Pass)
 
 ---
 
@@ -35,7 +35,7 @@ Healthcare journeys are often fragmented across disparate clinics, physical pape
 | 🧪 **Report Explanation** | AI-driven breakdown of complex lab values (e.g., CBC, Lipid Profile) into clear, plain-language patient explanations. |
 | 🚨 **Emergency QR System** | Dynamic, tokenized emergency QR code enabling first responders to instantly access lifesaving medical data without app login. |
 | 📱 **Lock-Screen Emergency** | Native Android persistent notification and lock-screen overlay allowing first responders to access the emergency QR without unlocking the device. |
-| 🔒 **Enterprise-Grade Security** | PostgreSQL Row Level Security (RLS), private Supabase Storage, scoped image resolution, and strict doctor-patient relationship isolation. |
+| 🔒 **Security & Data Privacy** | PostgreSQL Row Level Security (RLS), private Supabase Storage, scoped image resolution, and doctor-patient relationship isolation. |
 
 ---
 
@@ -168,7 +168,7 @@ graph TD
 - **Backend & Database:** Supabase, PostgreSQL 15+, `pgvector`, Row Level Security (RLS), Database Triggers & Functions.
 - **Serverless Compute:** Supabase Edge Functions (Deno, TypeScript).
 - **AI & ML:** Google Gemini (`gemini-3.6-flash`, `gemini-embedding-001`).
-- **Storage:** Supabase Storage (Private buckets: `medical-reports`, `profile-images`, `clinic-images`).
+- **Storage:** Supabase Storage (Private buckets: `medical-reports`, `profile-images`).
 - **Emergency Web Viewer:** Lightweight, responsive static web app (`emergency-web`).
 
 ---
@@ -256,7 +256,8 @@ flutter run
 
 ### Latest Release — v1.0.2
 
-[⬇️ Download Android APK (v1.0.2 — SehatPass-v1.0.2.apk)](https://github.com/Arsalan3969/Sehat-Pass/releases/tag/v1.0.2)
+- [⬇️ Direct Download Android APK (`SehatPass-v1.0.2.apk`)](https://github.com/Arsalan3969/Sehat-Pass/releases/download/v1.0.2/SehatPass-v1.0.2.apk)
+- [📦 View v1.0.2 Release Page](https://github.com/Arsalan3969/Sehat-Pass/releases/tag/v1.0.2)
 
 ## 🔐 Demo Credentials
 
@@ -311,11 +312,13 @@ flutter test
 ## 👥 Authors & Contributors
 
 - **Muhammad Arsalan Bin Tariq** &mdash; [@Arsalan3969](https://github.com/Arsalan3969)
-- **Antigravity**
+
+### AI Development Tools
+- **ChatGPT** & **Antigravity** (AI coding assistants)
 
 ---
 
 ## 🔗 Repository & Contact
 
-- **GitHub Repository:** [https://github.com/Arsalan3969/SehatPass](https://github.com/Arsalan3969/SehatPass)
-- **Issues & Feedback:** [https://github.com/Arsalan3969/SehatPass/issues](https://github.com/Arsalan3969/SehatPass/issues)
+- **GitHub Repository:** [https://github.com/Arsalan3969/Sehat-Pass](https://github.com/Arsalan3969/Sehat-Pass)
+- **Issues & Feedback:** [https://github.com/Arsalan3969/Sehat-Pass/issues](https://github.com/Arsalan3969/Sehat-Pass/issues)
